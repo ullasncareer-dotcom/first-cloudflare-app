@@ -1,86 +1,34 @@
 <!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#0b1020">
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#0b1020">
 <title>AI Daily Digest | Ullas Lab</title>
 <style>
-:root{--bg:#0b1020;--panel:#121a2d;--panel2:#18233a;--text:#edf3ff;--muted:#9eabc3;--line:#293650;--accent:#83e1c1;--blue:#8bb8ff}
-*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 80% -10%,#20365a 0,transparent 42%),var(--bg);color:var(--text);font:16px/1.55 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial}
-a{color:inherit;text-decoration:none}.wrap{max-width:1120px;margin:auto;padding:22px}
-header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:8px 0 26px;border-bottom:1px solid var(--line)}
-.brand{font-weight:850;letter-spacing:.12em;font-size:14px}.brand span{color:var(--accent)}nav{display:flex;gap:20px;color:var(--muted);font-size:14px}nav a:first-child{color:var(--text)}
-.crumb{color:var(--muted);font-size:13px;margin:22px 0}.crumb b{color:var(--text);font-weight:600}
-.hero{padding:22px 0 26px;display:flex;justify-content:space-between;align-items:end;gap:24px}.eyebrow{color:var(--accent);font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
-h1{font-size:clamp(36px,6vw,62px);line-height:1.02;letter-spacing:-.045em;margin:10px 0 12px}.sub{color:var(--muted);max-width:650px;margin:0}.date{color:var(--muted);font-size:13px;text-align:right;white-space:nowrap}
-.notice{background:#29233a;border:1px solid #55456e;color:#d9c9f4;border-radius:12px;padding:11px 14px;font-size:13px;margin:8px 0 22px}
-.controls{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:20px 0}
-input{flex:1;min-width:190px;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 14px;color:var(--text);font:inherit}
-button,.chip{border:1px solid var(--line);background:var(--panel);color:var(--muted);border-radius:999px;padding:9px 14px;font:inherit;font-size:13px;cursor:pointer}
-button.primary{background:var(--accent);border-color:var(--accent);color:#092018;font-weight:750}
-.chip.active{background:var(--panel2);border-color:var(--accent);color:var(--accent)}
-.layout{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(250px,.8fr);gap:20px}
-.section-title{display:flex;justify-content:space-between;align-items:center;margin:8px 0 14px}.section-title h2{font-size:18px;margin:0}.section-title span{font-size:12px;color:var(--muted)}
-.feature{background:linear-gradient(135deg,#1c3150,#17243b 65%,#172d35);border:1px solid #344a67;border-radius:18px;padding:22px;margin-bottom:14px}
-.tag{font-size:11px;color:var(--accent);font-weight:800;text-transform:uppercase;letter-spacing:.12em}
-.feature h2{font-size:25px;line-height:1.18;margin:10px 0}.feature p,.story p{color:var(--muted);margin:8px 0 14px}
-.meta{color:#9eabc3;font-size:12px}.story{background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:18px;margin-bottom:12px}
-.story h3{font-size:18px;line-height:1.25;margin:7px 0}.story .top{display:flex;justify-content:space-between;gap:12px;align-items:center}.pill{font-size:11px;color:var(--blue);background:#1b2b47;border-radius:999px;padding:4px 9px;white-space:nowrap}
-.story a{color:var(--accent);font-size:13px;font-weight:650}.story a:hover{text-decoration:underline}
-.sidecard{background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:18px;margin-bottom:14px}.sidecard h3{margin:0 0 12px;font-size:16px}.bullet{padding:10px 0;border-top:1px solid var(--line);font-size:14px}.bullet small{display:block;color:var(--muted);margin-top:3px}
-footer{border-top:1px solid var(--line);margin-top:34px;padding:22px 0;color:var(--muted);font-size:12px}
-.empty{display:none;color:var(--muted);padding:24px;text-align:center}
-@media(max-width:760px){.wrap{padding:16px}.hero{display:block}.date{text-align:left;margin-top:14px}nav{gap:12px;font-size:12px}.layout{grid-template-columns:1fr}.side{display:grid;grid-template-columns:1fr 1fr;gap:12px}.sidecard{margin:0}}
-@media(max-width:480px){nav a:nth-child(2),nav a:nth-child(3){display:none}.side{grid-template-columns:1fr}.feature h2{font-size:22px}}
-</style>
-</head>
-<body>
-<div class="wrap">
-<header>
-  <a class="brand" href="../index.html">ULLAS <span>LAB</span></a>
-  <nav><a href="../index.html">Home</a><a href="../snake/">Mini Arcade</a><a href="./">AI Digest</a></nav>
-</header>
+:root{--bg:#0b1020;--panel:#121a2d;--text:#edf3ff;--muted:#9eabc3;--line:#293650;--accent:#83e1c1;--blue:#8bb8ff}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 85% 0,#20365a 0,transparent 43%),var(--bg);color:var(--text);font:16px/1.55 system-ui,-apple-system,Segoe UI,Roboto,Arial}.wrap{max-width:1120px;margin:auto;padding:22px}a{color:inherit;text-decoration:none}
+header{display:flex;justify-content:space-between;align-items:center;padding:8px 0 24px;border-bottom:1px solid var(--line)}.brand{font-weight:850;letter-spacing:.12em;font-size:14px}.brand span{color:var(--accent)}nav{display:flex;gap:20px;color:var(--muted);font-size:14px}.crumb{color:var(--muted);font-size:13px;margin:22px 0}.crumb b{color:var(--text)}
+.hero{padding:22px 0 26px}.eyebrow,.tag{color:var(--accent);font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}h1{font-size:clamp(38px,6vw,62px);line-height:1.02;letter-spacing:-.045em;margin:10px 0}.sub{color:var(--muted);max-width:680px;margin:0}.status{display:flex;align-items:center;gap:8px;color:var(--muted);font-size:13px;margin-top:18px}.dot{width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 12px var(--accent)}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0}.toolbar input{flex:1;min-width:190px;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px;color:var(--text);font:inherit}.chip{border:1px solid var(--line);background:var(--panel);color:var(--muted);border-radius:999px;padding:9px 14px;cursor:pointer}.chip.active{border-color:var(--accent);color:var(--accent)}button.refresh{background:var(--accent);color:#092018;border:0;border-radius:999px;padding:10px 16px;font-weight:750;cursor:pointer}.refresh:disabled{opacity:.6;cursor:wait}
+.layout{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(250px,.8fr);gap:20px}.section{display:flex;justify-content:space-between;align-items:center;margin:8px 0 14px}.section h2{font-size:19px;margin:0}.meta{color:var(--muted);font-size:12px}.story{background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:18px;margin-bottom:12px}.story h3{font-size:19px;line-height:1.25;margin:8px 0}.story p{color:var(--muted);margin:8px 0 12px}.story a.source{color:var(--accent);font-size:13px;font-weight:700}.pill{font-size:11px;color:var(--blue);background:#1b2b47;border-radius:999px;padding:4px 9px}.top{display:flex;justify-content:space-between;gap:10px;align-items:center}.sidecard{background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:18px;margin-bottom:14px}.sidecard h3{margin:0 0 10px}.sidecard p,.sidecard li{color:var(--muted);font-size:13px}.sidecard ul{padding-left:18px}.loading,.empty{padding:28px;text-align:center;color:var(--muted);background:var(--panel);border:1px solid var(--line);border-radius:14px}.error{color:#ffd39a}.foot{border-top:1px solid var(--line);margin-top:32px;padding:22px 0;color:var(--muted);font-size:12px}
+@media(max-width:760px){.wrap{padding:16px}.layout{grid-template-columns:1fr}nav{gap:12px;font-size:12px}.side{display:grid;grid-template-columns:1fr 1fr;gap:12px}.sidecard{margin:0}}@media(max-width:480px){nav a:nth-child(2){display:none}.side{grid-template-columns:1fr}}
+</style></head><body><div class="wrap">
+<header><a class="brand" href="../index.html">ULLAS <span>LAB</span></a><nav><a href="../index.html">Home</a><a href="../snake/">Mini Arcade</a><a href="./">AI Digest</a></nav></header>
 <div class="crumb"><a href="../index.html">Home</a> &nbsp;›&nbsp; <b>AI Daily Digest</b></div>
-<section class="hero">
- <div><div class="eyebrow">Your daily intelligence briefing</div><h1>AI, without<br>the noise.</h1><p class="sub">A quick scan of the ideas, products and developments shaping artificial intelligence — curated into one readable briefing.</p></div>
- <div class="date"><div id="today"></div><strong>THE DAILY EDITION</strong></div>
-</section>
-<div class="notice">⚡ Prototype edition: these are illustrative sample stories, not live news. Automated news collection and AI summaries are the next upgrade.</div>
-<div class="controls">
- <input id="search" type="search" placeholder="Search this edition…">
- <button class="chip active" data-filter="All">All</button><button class="chip" data-filter="Models">Models</button><button class="chip" data-filter="Business">Business</button><button class="chip" data-filter="Research">Research</button><button class="chip" data-filter="Policy">Policy</button>
-</div>
-<div class="layout">
-<main>
- <div class="section-title"><h2>Today's briefing</h2><span id="count">6 stories</span></div>
- <article class="feature searchable" data-category="Models">
-  <div class="tag">The big picture · Models</div>
-  <h2>AI is moving from chat interfaces toward systems that can take action</h2>
-  <p>The next wave of AI products is increasingly focused on completing multi-step tasks: using tools, coordinating workflows and checking results. The hard questions are shifting from “Can it answer?” to “Can it do this reliably?”</p>
-  <div class="meta">5 min read · Editorial overview</div>
- </article>
- <div id="stories">
-  <article class="story searchable" data-category="Business"><div class="top"><span class="tag">Business</span><span class="pill">Industry</span></div><h3>Cloud providers are competing to make AI infrastructure easier to consume</h3><p>Managed model platforms, specialised chips and usage-based pricing are making it easier for teams to experiment without building every layer themselves.</p><div class="meta">3 min read · Sample analysis</div></article>
-  <article class="story searchable" data-category="Models"><div class="top"><span class="tag">Models</span><span class="pill">Product watch</span></div><h3>Smaller models are becoming more useful for focused, everyday tasks</h3><p>Efficiency matters: compact models can be attractive when latency, privacy, predictable cost or on-device operation matters more than peak capability.</p><div class="meta">2 min read · Sample analysis</div></article>
-  <article class="story searchable" data-category="Research"><div class="top"><span class="tag">Research</span><span class="pill">Science</span></div><h3>Evaluation is becoming as important as model capability</h3><p>Benchmarks alone rarely tell the whole story. Teams increasingly need task-specific testing, reproducible evaluations and monitoring after deployment.</p><div class="meta">4 min read · Sample analysis</div></article>
-  <article class="story searchable" data-category="Business"><div class="top"><span class="tag">Business</span><span class="pill">Enterprise</span></div><h3>Enterprise AI adoption depends on data access and governance</h3><p>Connecting assistants to company information is only half the job. Permissions, auditability, data quality and clear ownership determine whether deployments are useful.</p><div class="meta">3 min read · Sample analysis</div></article>
-  <article class="story searchable" data-category="Policy"><div class="top"><span class="tag">Policy</span><span class="pill">Trust & safety</span></div><h3>AI governance is becoming an operational discipline</h3><p>Organisations are turning broad principles into practical controls: risk reviews, documentation, human oversight and incident response processes.</p><div class="meta">3 min read · Sample analysis</div></article>
- </div>
- <div class="empty" id="empty">No stories match that search.</div>
-</main>
-<aside class="side">
- <div class="sidecard"><h3>In 60 seconds</h3><div class="bullet">Agents are moving into real workflows<small>Reliability is the differentiator.</small></div><div class="bullet">Infrastructure is becoming more accessible<small>Managed services lower the entry barrier.</small></div><div class="bullet">Governance is part of delivery<small>Trust must be designed in.</small></div></div>
- <div class="sidecard"><h3>What we're watching</h3><div class="bullet">AI agents & automation</div><div class="bullet">Frontier and open models</div><div class="bullet">Microsoft, Google, OpenAI & Anthropic</div><div class="bullet">Cloud infrastructure & chips</div><div class="bullet">Regulation and safety</div></div>
- <div class="sidecard"><h3>Editorial promise</h3><p class="meta">Separate reported facts from analysis. Link to original reporting. Prefer multiple sources for significant stories. No invented headlines.</p></div>
- </aside>
-</div>
-<footer>ULLAS LAB · AI DAILY DIGEST <span style="float:right">A small experiment, built with curiosity.</span></footer>
-</div>
+<section class="hero"><div class="eyebrow">Your on-demand intelligence briefing</div><h1>AI, without<br>the noise.</h1><p class="sub">Pull the latest AI headlines whenever you visit or hit refresh. Every pull requests fresh feed data from the publishers.</p><div class="status"><span class="dot"></span><span id="status">Connecting to news sources…</span></div></section>
+<div class="toolbar"><input id="search" type="search" placeholder="Search headlines…"><button class="chip active" data-filter="All">All</button><button class="chip" data-filter="Labs">Labs</button><button class="chip" data-filter="Research">Research</button><button class="chip" data-filter="Industry">Industry</button><button class="refresh" id="refresh">↻ Refresh news</button></div>
+<div class="layout"><main><div class="section"><h2>Latest headlines</h2><span class="meta" id="count">Loading…</span></div><div id="stories" class="loading">Fetching the latest headlines…</div><div id="empty" class="empty" hidden>No headlines match your search.</div></main>
+<aside class="side"><div class="sidecard"><h3>Sources</h3><ul><li>OpenAI News</li><li>Google DeepMind</li><li>Google AI</li><li>Hugging Face</li></ul><p>Publisher RSS feeds are requested each time you refresh.</p></div><div class="sidecard"><h3>How refresh works</h3><p>Each pull makes new requests with browser caching disabled and a unique cache-busting value. Publishers may still return the same articles if nothing newer has been published.</p></div><div class="sidecard"><h3>Coming later</h3><p>AI-written summaries and grouping related stories. No database required for this live-feed version.</p></div></aside></div>
+<footer>ULLAS LAB · AI DAILY DIGEST · Headlines remain the property of their original publishers.</footer></div>
 <script>
-const now=new Date();document.getElementById('today').textContent=now.toLocaleDateString(undefined,{weekday:'long',year:'numeric',month:'long',day:'numeric'});
-let active='All';const search=document.getElementById('search');const cards=[...document.querySelectorAll('.searchable')];
-function filter(){let q=search.value.toLowerCase(),shown=0;cards.forEach(c=>{let ok=(active==='All'||c.dataset.category===active)&&c.innerText.toLowerCase().includes(q);c.style.display=ok?'':'none';if(ok)shown++});document.getElementById('count').textContent=shown+' stories';document.getElementById('empty').style.display=shown?'none':'block'}
-document.querySelectorAll('[data-filter]').forEach(b=>b.addEventListener('click',()=>{active=b.dataset.filter;document.querySelectorAll('[data-filter]').forEach(x=>x.classList.toggle('active',x===b));filter()}));search.addEventListener('input',filter);
-</script>
-</body></html>
+const feeds=[
+ {name:'OpenAI',url:'https://openai.com/news/rss.xml',cat:'Labs'},
+ {name:'Google DeepMind',url:'https://deepmind.google/blog/rss.xml',cat:'Research'},
+ {name:'Google AI',url:'https://blog.google/technology/ai/rss/',cat:'Labs'},
+ {name:'Hugging Face',url:'https://huggingface.co/blog/feed.xml',cat:'Industry'}
+];
+let all=[],filter='All';const esc=s=>String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function clean(s){let d=document.createElement('div');d.innerHTML=s||'';return(d.textContent||'').replace(/\s+/g,' ').trim()}
+function render(){const q=document.getElementById('search').value.toLowerCase();const items=all.filter(x=>(filter==='All'||x.cat===filter)&&(`${x.title} ${x.description} ${x.source}`.toLowerCase().includes(q)));document.getElementById('count').textContent=items.length+' headlines';document.getElementById('empty').hidden=items.length!==0;document.getElementById('stories').innerHTML=items.map(x=>`<article class="story"><div class="top"><span class="tag">${esc(x.source)}</span><span class="pill">${esc(x.cat)}</span></div><h3>${esc(x.title)}</h3><p>${esc(x.description.slice(0,260))}${x.description.length>260?'…':''}</p><div class="top"><span class="meta">${x.date?new Date(x.date).toLocaleDateString():''}</span><a class="source" href="${esc(x.link)}" target="_blank" rel="noopener noreferrer">Read original article ↗</a></div></article>`).join('')||'<div class="loading">No matching headlines.</div>'}
+async function loadFeed(feed){const nonce=Date.now()+'-'+Math.random().toString(36).slice(2);const api='https://api.rss2json.com/v1/api.json?rss_url='+encodeURIComponent(feed.url)+'&cb='+nonce;const r=await fetch(api,{cache:'no-store'});if(!r.ok)throw new Error('Feed request failed');const j=await r.json();if(j.status!=='ok')throw new Error(j.message||'Feed unavailable');return(j.items||[]).map(i=>({title:clean(i.title),description:clean(i.description||i.content),link:i.link,date:i.pubDate,source:feed.name,cat:feed.cat})).filter(x=>x.title&&x.link)}
+async function load(){const btn=document.getElementById('refresh'),status=document.getElementById('status');btn.disabled=true;btn.textContent='↻ Fetching…';status.textContent='Requesting fresh feeds…';document.getElementById('stories').className='loading';document.getElementById('stories').textContent='Fetching the latest headlines…';try{const results=await Promise.allSettled(feeds.map(loadFeed));all=results.filter(x=>x.status==='fulfilled').flatMap(x=>x.value);const failed=results.filter(x=>x.status==='rejected').length;all.sort((a,b)=>new Date(b.date||0)-new Date(a.date||0));const seen=new Set();all=all.filter(x=>{const k=x.link||x.title;if(seen.has(k))return false;seen.add(k);return true});status.textContent=all.length?`Pulled ${new Date().toLocaleTimeString()} · ${failed?failed+' source(s) unavailable':'All sources responding'}`:'No feeds returned headlines. Try again later.';document.getElementById('stories').className='';render()}catch(e){status.textContent='Could not load news right now. Please try again later.';status.classList.add('error');document.getElementById('stories').textContent='News feed unavailable.'}finally{btn.disabled=false;btn.textContent='↻ Refresh news'}}
+document.getElementById('refresh').addEventListener('click',load);document.getElementById('search').addEventListener('input',render);document.querySelectorAll('[data-filter]').forEach(b=>b.addEventListener('click',()=>{filter=b.dataset.filter;document.querySelectorAll('[data-filter]').forEach(x=>x.classList.toggle('active',x===b));render()}));load();
+</script></body></html>
